@@ -1,4 +1,4 @@
-As the [login page](https://gonefishing.toolforge.org/login) implies, 🎣 is a tool to find starting points for sockpuppetry. That is about all the login page implies.
+As the [login page](https://gonefishing.toolforge.org/login) implies, 🎣 is a tool to find starting points for sockpuppetry. That is about all the login page implies. 🎣 is a tool to find starting points for sockpuppetry *using AI [stylometric](https://en.wikipedia.org/wiki/Stylometry) (writing style) analysis.*
 ## Basic usage
 Say I want to find accounts with similar writing styles as [Drumptf](https://en.wikipedia.org/wiki/User:Drumptf). I would enter their username into the prompt:
 
@@ -24,6 +24,6 @@ Here you can also filter the accounts table using the filtering options (which s
 
 #### Tags
 
-Tags can aggregate multiple accounts into one "pseudo-user", which will be compared against existing users like any other previously compared user. For example, in the above screenshot, notice how the queried account is most similar to "TotalTruthTeller24", which doesn't have an account creation date, edits, userpage, etc. That is a tag, aggregating the edits of all known TotalTruthTeller24 socks, so that there is more data to compare to. Existing tags can be viewed [here](https://gonefishing.toolforge.org/tags). To add one or more users to a tag, select them all with the <kbd>Select all</kbd>/<kbd>Unselect all</kbd> buttons or the checkboxes to the very left of the accounts table, enter the tag you want to add the account to, and press <kbd>Add to tag</kbd>.
+Tags can aggregate multiple accounts into one "pseudo-user", which will be compared against existing users like any other previously compared user. For example, in the above screenshot, notice how the queried account is most similar to "TotalTruthTeller24", which doesn't have an account creation date, edits, userpage, etc. That is a tag, aggregating the edits of all known TotalTruthTeller24 socks, so that there is more data to compare to. Existing tags can be viewed [here](https://gonefishing.toolforge.org/tags). To add one or more users to a tag, select them all with the <kbd>Select all</kbd>/<kbd>Unselect all</kbd> buttons or the checkboxes to the very left of the accounts table, enter the tag you want to add the account to, and press <kbd>Add to tag</kbd>. Tags are ordered by cosine distance from the centroid; this means that tags lower on the table are more dissimilar to other members of the tag.
 ### Log
 All actions are [logged](https://gonefishing.toolforge.org/log).
