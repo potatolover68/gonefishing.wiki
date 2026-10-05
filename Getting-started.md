@@ -14,7 +14,7 @@ Then press compare. "Drumptf" will then be queued for processing. Depending on t
 ### Comparison page
 Once an account is processed, you will be brought to the comparison page. The biggest part of the comparison page is the accounts table, which lists previously compared accounts in order of most similar writing style.
 > [!WARNING]
-> A similarity greater than 0.80-0.85 is a good threshold for "these accounts might be the same person", however, also do note that, by its very nature, good encyclopedic writing is dispassionate and bland, so when comparing ultra-experienced editors take the similarity score with an extra large grain of salt. Also do note that AI-generated text also tends to be ranked as incredibly similar to other AI text, so take from that what you will.
+> A similarity greater than 0.80-0.85 is a good threshold for "these accounts might be the same person" for new users (>0.90 for more experienced editors), however, also do note that, by its very nature, good encyclopedic writing is dispassionate and bland, so when comparing ultra-experienced editors take the similarity score with an extra large grain of salt. Also do note that AI-generated text also tends to be ranked as incredibly similar to other AI text, so take from that what you will.
 
 Here you can also filter the accounts table using the filtering options (which should be self-explanatory) and add tags (detailed below).
 > [!TIP]
